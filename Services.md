@@ -16,5 +16,4 @@ This [class](https://github.com/hermajan/lib/blob/master/src/services/Twitter.ph
 $t = new \Lib\Services\Twitter();
 $t->tweetByID("539790403290271744"); // returns HTML element of tweet specified by ID
 $t->tweetByURL("https://twitter.com/jack/status/20"); // returns HTML element of tweet specified by URL
-$t->lastTweet("DJohnny"); // returns HTML element of last tweet from specified user
 ```
