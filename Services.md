@@ -2,7 +2,7 @@
 This module has some classes for getting data from various services.
 
 ## Gravatar
-This [class](https://github.com/hermajan/lib/blob/master/src/services/Gravatar.php) is an implementation of getting images from Gravatar. For example use it like this:
+This [class](https://github.com/hermajan/lib/blob/master/src/services/Gravatar.php) is an implementation of getting images from [Gravatar](https://en.gravatar.com/). For example use it like this:
 ```php
 $g = new \Lib\Services\Gravatar("MyEmailAddress@example.com");
 $g->createURL(); // returns URL of Gravatar image
