@@ -7,7 +7,6 @@ composer require hermajan/lib:dev-master
 ```
 
 It has few modules:
-* [Geo](geo)
-* [Net](net)
-* [Services](services)
-
+* <a href="geo"><i class="fa fa-globe" aria-hidden="true"></i> Geo</a>
+* <a href="net"><i class="fa fa-sitemap" aria-hidden="true"></i> Net</a>
+* <a href="services"><i class="fa fa-server" aria-hidden="true"></i> Services</a>
