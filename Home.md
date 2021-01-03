@@ -3,7 +3,7 @@ Lib is a library with functions for web applications. It is available on <a href
 
 It can be installed via [Composer](https://getcomposer.org):
 ```bash
-composer require hermajan/lib:dev-master
+composer require hermajan/lib
 ```
 
 It has few modules:
