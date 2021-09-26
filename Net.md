@@ -1,5 +1,4 @@
-# Net
-This module has functions for working with internet related things.
+<p id="wiki-perex">Module with functions for working with internet related things.</p>
 
 ## Addresses
 For example it can show:
