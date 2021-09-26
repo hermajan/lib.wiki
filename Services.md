@@ -1,5 +1,4 @@
-# Services
-This module has some classes for getting data from various services.
+<p id="wiki-perex">Module with some classes for getting data from various services.</p>
 
 ## Gravatar
 This [class](https://github.com/hermajan/lib/blob/master/src/services/Gravatar.php) is an implementation of getting images from [Gravatar](https://en.gravatar.com/). For example use it like this:
